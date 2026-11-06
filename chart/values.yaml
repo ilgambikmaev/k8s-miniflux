@@ -1,0 +1,10 @@
+replicaCount: 3
+image:
+  repository: miniflux/miniflux
+  tag: latest
+dbSecret: pg-app
+admin:
+  username: admin
+  password: admin12345
+service:
+  port: 8080
